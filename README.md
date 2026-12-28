@@ -1,6 +1,6 @@
 # Jose Manuel Camacho Olaya (`JosetoCa`)
 
-Estudiante e investigador en **Física Computacional, Óptica y Fotónica, Aprendizaje Automático y Análisis de Datos Experimentales** en el Instituto de Física, **Universidad de Antioquia**.
+Estudiante e investigador en **Óptica y Fotónica, Física Computacional, Aprendizaje Automático y Análisis de Datos Experimentales** en el Instituto de Física, **Universidad de Antioquia**.
 
 Desarrollo código científico reproducible en **Python (CPU y GPU/CUDA)** enfocado en óptica de Fourier, criptografía óptica, simulaciones numéricas (FEM, PWE, Monte Carlo, mecánica estadística y cuántica), instrumentación experimental y modelado cuantitativo con Machine Learning.
 
@@ -13,12 +13,12 @@ Desarrollo código científico reproducible en **Python (CPU y GPU/CUDA)** enfoc
 
 | Repositorio | Descripción | Stack principal |
 |---|---|---|
+| [**jtc-deep-learning-decryption**](https://github.com/JosetoCa/jtc-deep-learning-decryption) | Modelos de Deep Learning (ResNet, U-Net, atención y entrenamiento *on-the-fly*) para recuperación de imágenes encriptadas en JTC. | Python, TensorFlow/Keras, NumPy, SciPy |
+| [**jtc-optical-secret-sharing**](https://github.com/JosetoCa/jtc-optical-secret-sharing) | Esquemas umbral $(t, n)$ de compartición óptica de secretos en JTC (Lagrange en $\mathbb{R}/\mathbb{C}$, Gerchberg–Saxton y hologramas BAE para SLM). | Python, CuPy, `lab_gpu`, NumPy, `slmpy` |
 | [**fourier-optics-gpu**](https://github.com/JosetoCa/fourier-optics-gpu) | Librería instalable (`lab_gpu`) acelerada en GPU con kernels CUDA fusionados para FFT óptica, propagación de Fresnel (TF/IR) y utilidades JTC. | Python, CuPy, CUDA, `pyproject.toml`, `unittest` |
 | [**phononic-crystals-2d**](https://github.com/JosetoCa/phononic-crystals-2d) | Simulación PWE (GPU) y FEM 2.5D paralelo (CPU) de atenuación acústica en cristales fonónicos 2D con defectos estructurales + manuscrito LaTeX. | Python, CuPy, Gmsh, Meshio, SciPy Sparse, LaTeX |
-| [**jtc-optical-secret-sharing**](https://github.com/JosetoCa/jtc-optical-secret-sharing) | Esquemas umbral $(t, n)$ de compartición óptica de secretos en JTC (Lagrange en $\mathbb{R}/\mathbb{C}$, Gerchberg–Saxton y hologramas BAE para SLM). | Python, CuPy, `lab_gpu`, NumPy, `slmpy` |
-| [**football-match-prediction-ml**](https://github.com/JosetoCa/football-match-prediction-ml) | Pipeline ETL y ML cuantitativo anti-*data leakage*: Elo dinámico, Regresión Bivariada de Poisson, Dixon–Coles, CatBoost, ensambles calibrados y backtesting Kelly/EV. | Python, Pandas, Scikit-learn, CatBoost, SciPy, SQLite |
-| [**jtc-deep-learning-decryption**](https://github.com/JosetoCa/jtc-deep-learning-decryption) | Modelos de Deep Learning (ResNet, U-Net, atención y entrenamiento *on-the-fly*) para recuperación de imágenes encriptadas en JTC. | Python, TensorFlow/Keras, NumPy, SciPy |
 | [**blender-jtc-optical-bench**](https://github.com/JosetoCa/blender-jtc-optical-bench) | Librería procedural `optical_bench` en Blender Cycles GPU para construir y renderizar bancos de óptica experimental en 3D con materiales PBR. | Python, Blender (`bpy`), Cycles GPU |
+| [**football-match-prediction-ml**](https://github.com/JosetoCa/football-match-prediction-ml) | Pipeline ETL y ML cuantitativo anti-*data leakage*: Elo dinámico, Regresión Bivariada de Poisson, Dixon–Coles, CatBoost, ensambles calibrados y backtesting Kelly/EV. | Python, Pandas, Scikit-learn, CatBoost, SciPy, SQLite |
 
 ---
 
